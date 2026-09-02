@@ -54,6 +54,7 @@ It contains 569 samples and 30 numerical features. The target contains two class
 ## 8. Files
 - `Disease_Prediction_using_Machine_Learning.ipynb` — complete Colab/Jupyter notebook.
 - `README.md` — project documentation.
-- `requirements.txt` — Python packages.
 - `results/` — folder for generated results and figures.
 
+## 9. Dataset Reference
+The dataset is distributed with scikit-learn as the Wisconsin Diagnostic Breast Cancer dataset. The original dataset is associated with the UCI Machine Learning Repository.
