@@ -1,0 +1,9 @@
+## 6. Results
+
+| Model | Accuracy | Precision | Recall | F1-Score |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 98.25% | 98.61% | 98.61% | 98.61% |
+| Random Forest | 95.61% | 95.89% | 97.22% | 96.55% |
+| SVM | 98.25% | 98.61% | 98.61% | 98.61% |
+
+The exact results depend on the split and model settings. These values use `random_state=42`.
