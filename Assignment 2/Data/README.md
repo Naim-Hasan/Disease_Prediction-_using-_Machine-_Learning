@@ -1,0 +1,1 @@
+Place your preprocessed ECG train/test CSV files here locally. Expected names: mitbih_train.csv and mitbih_test.csv. Each row contains 187 signal values plus one integer class label. Do not commit patient data or dataset files unless the dataset license explicitly permits redistribution.\n
