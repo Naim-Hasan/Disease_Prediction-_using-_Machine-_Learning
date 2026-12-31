@@ -1,0 +1,1 @@
+Training outputs are generated here when federated_ecg.py runs. Result CSVs and plots may be committed after verifying the experiment and data source.\n
